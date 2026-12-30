@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="foto.jpg" alt="Foto Willyam Fadhil Azka" width="180">
+<img src="foto.jpeg" alt="Foto Willyam Fadhil Azka" width="180">
 
 # Willyam Fadhil Azka
 
